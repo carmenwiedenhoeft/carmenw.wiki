@@ -1,6 +1,6 @@
 ## REPOSITORIES
 
-DeepMind github repository: 
+## DeepMind github repository
 https://github.com/deepmind/deepmind-research
 
 
