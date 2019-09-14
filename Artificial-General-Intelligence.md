@@ -3,7 +3,6 @@ REPOSITORIES
 DeepMind github repository: 
 https://github.com/deepmind/deepmind-research
 
-https://github.com/deepmind/deepmind-research/blob/master/
 
 
 PUBLICATIONS
