@@ -9,7 +9,7 @@ https://github.com/deepmind/deepmind-research
 
 ### July 2019
 
-**“Towards artificial general intelligence with hybrid Tianjic chip architecture“ by (Pei, Deng, Song, Zhao, Zhang, Wu, & Wang 2019) in _Nature_**
+**Towards artificial general intelligence with hybrid Tianjic chip architecture by (Pei, Deng, Song, Zhao, Zhang, Wu, & Wang 2019) in _Nature_**
 
 ### Abstract:
 
